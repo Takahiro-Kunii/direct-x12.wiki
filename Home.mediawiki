@@ -1,16 +1,15 @@
 Welcome to the direct-x12 wiki!
 
 == レンダリング ==
-ここでは座標等の3次元情報を元に、2次元画像を作成することをさす。<br/>
 3次元空間上の視点の位置、視線方向や、視野範囲といった情報を与えてやれば、その視点から見える物体を描画できる。この作業をレンダリングという。
 
 === 元になる3次元情報 ===
-立方体の頂点座標r(x, y, z)は…
+立方体の頂点座標r(x, y, z)は視点の位置、視線方向や、視野範囲といった情報と合わせて
 
 <img src="https://github.com/Takahiro-Kunii/direct-x12/blob/master/doc/3d.png?raw=true">
 
 === レンダリングされた2次元画像 ===
-2次元画像上のr'(h, v)という座標に変換され立方体の頂点として表示される
+視点からの視界として、2次元画像上のr'(h, v)という座標に変換され立方体の頂点として表示される
 
 <img src="https://github.com/Takahiro-Kunii/direct-x12/blob/master/doc/2d.png?raw=true">
 
