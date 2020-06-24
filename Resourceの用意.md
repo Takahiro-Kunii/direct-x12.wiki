@@ -8,6 +8,6 @@ DeviceオブジェクトへのCreateCommittedResourceメッセージに、どう
 * テクスチャ
 
 といったものがある。
-指定するサイズは256バイト境界という制限がある。
+定数用の場合、指定するサイズは256バイト境界という決まりがある。
 
 ![](https://github.com/Takahiro-Kunii/direct-x12/blob/master/doc/CreatePipelineState.png?raw=true)
